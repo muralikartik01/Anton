@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anton OS — Autonomous Engineering Environment &amp; SDK</title>
+<meta name="description" content="Anton OS is the autonomous engineering operating system — it plans, executes, and reviews your engineering work with a human approval gate before anything is written.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BOOT SEQUENCE -->
+<div id="boot">
+  <div class="boot-mark" id="bootMark">
+    <img src="assets/logo-mark.png" alt="">
+    <div class="boot-lid top"></div>
+    <div class="boot-lid bot"></div>
+  </div>
+  <div class="boot-status"><span class="dot">●</span><span id="bootStatus">initializing kernel...</span></div>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:6px;min-height:40px">
+    <div class="boot-brand" id="bootBrand"></div>
+    <div class="boot-tag" id="bootTag" style="opacity:0">Autonomous Engineering Environment &amp; SDK</div>
+  </div>
+  <div class="boot-skip">click to skip</div>
+</div>
+
+<!-- NAV -->
+<nav class="aos-nav">
+  <a href="#top" class="aos-logo">
+    <span class="mark"><img src="assets/logo-mark.png" alt="Anton OS"></span>
+    <span class="aos-logo-word">ANTON OS</span>
+  </a>
+  <div class="aos-nav-links">
+    <a href="#features">Features</a>
+    <a href="#how-it-works">How it works</a>
+    <a href="#waitlist">Waitlist</a>
+  </div>
+  <a href="../index.html" class="aos-nav-back">Anton IO ↗</a>
+  <button class="aos-burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section class="aos-hero" id="top">
+  <div>
+    <h1 class="aos-title">Engineering,<br>on <span class="hl">autopilot.</span></h1>
+    <p class="aos-sub">The next-generation engineering operating system. It plans, executes, and reviews your engineering work inside the tools you already use — with a human approval gate before anything is written. Accelerate and automate the entire process without losing control of it.</p>
+    <div class="aos-cta-row">
+      <a href="#waitlist" class="aos-btn-primary">./join-waitlist</a>
+      <a href="#how-it-works" class="aos-btn-ghost">see how it works →</a>
+    </div>
+  </div>
+
+  <div class="term-panel">
+    <div class="term-chrome">
+      <span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span>
+      <span class="term-chrome-label">anton-os — runtime</span>
+    </div>
+    <div class="term-body">
+      <div class="term-row-top">
+        <span class="mark term-brand-mark"><img src="assets/logo-mark.png" alt=""></span>
+        <span class="term-brand">ANTON OS</span><span class="term-ver">v1.4</span>
+        <span class="term-pill">● AGENT</span>
+      </div>
+      <div class="term-tagline">Autonomous Engineering Environment &amp; SDK</div>
+      <div class="term-rule"></div>
+      <div class="term-kv">
+        <span class="k">Workspace</span><span>~/your-repo <span class="term-ink">(git: main)</span></span>
+        <span class="k">Context</span><span><span class="term-red">▰▰▰▰▰▰</span><span class="term-bar-track">▱▱▱▱</span>&nbsp;14.2k/200k</span>
+        <span class="k">Servers</span><span><span class="term-ink">●</span> filesystem&nbsp; <span class="term-ink">●</span> github&nbsp; <span class="term-ink">●</span> database</span>
+      </div>
+      <div class="term-rule"></div>
+      <div class="term-cmds">
+        <div class="term-cmd">/migrate <span>— plan a governed change</span></div>
+        <div class="term-cmd">/approve <span>— unlock the blueprint gate</span></div>
+        <div class="term-cmd">/resume <span>— continue from any run</span></div>
+      </div>
+      <div class="term-prompt"><span class="car">❯</span><span class="term-cursor"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY ANTON OS -->
+<section class="aos-section" id="features">
+  <div class="aos-section-head">
+    <div class="aos-section-eyebrow">Why Anton OS</div>
+    <h2 class="aos-section-title">Autonomy you can <span class="hl">actually audit.</span></h2>
+    <p class="aos-section-sub">Every safeguard is enforced by code, not by politely asking a model to behave. Nothing writes without your sign-off, and nothing is hidden from you along the way.</p>
+  </div>
+  <div class="aos-feature-grid">
+    <div class="aos-feature">
+      <span class="aos-feature-mark">[01]</span>
+      <div class="aos-feature-name">Everything is a file</div>
+      <div class="aos-feature-desc">Every rule, agent, and workflow lives as plain text in your repo. Nothing hidden, everything reviewable, everything diffable.</div>
+    </div>
+    <div class="aos-feature">
+      <span class="aos-feature-mark">[02]</span>
+      <div class="aos-feature-name">Approval before action</div>
+      <div class="aos-feature-desc">Work stops at a blueprint approval gate. Nothing executes, and nothing writes, until a human signs off.</div>
+    </div>
+    <div class="aos-feature">
+      <span class="aos-feature-mark">[03]</span>
+      <div class="aos-feature-name">Hooks, not promises</div>
+      <div class="aos-feature-desc">Safety boundaries — secrets, destructive operations, production targets — are blocked by code, automatically, every time.</div>
+    </div>
+    <div class="aos-feature">
+      <span class="aos-feature-mark">[04]</span>
+      <div class="aos-feature-name">Fully resumable runs</div>
+      <div class="aos-feature-desc">Every run is recorded end-to-end and can pick back up from a brand-new session, exactly where it left off.</div>
+    </div>
+    <div class="aos-feature">
+      <span class="aos-feature-mark">[05]</span>
+      <div class="aos-feature-name">Read-only by default</div>
+      <div class="aos-feature-desc">Source systems connect read-only unless a task explicitly needs to write. Nothing is touched by accident.</div>
+    </div>
+    <div class="aos-feature">
+      <span class="aos-feature-mark">[06]</span>
+      <div class="aos-feature-name">Specialized agents</div>
+      <div class="aos-feature-desc">Discovery, architecture, transformation, validation, and review each run as a separate, scoped agent — not one black box.</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="aos-section" id="how-it-works">
+  <div class="aos-section-head">
+    <div class="aos-section-eyebrow">How it works</div>
+    <h2 class="aos-section-title">Five steps. <span class="hl">One approval gate.</span></h2>
+  </div>
+  <div class="aos-log">
+    <div class="aos-log-row">
+      <div class="aos-log-tag">[01]</div>
+      <div class="aos-log-name">Discovery</div>
+      <div class="aos-log-desc">Anton OS maps your systems, schemas, and constraints before touching anything.</div>
+    </div>
+    <div class="aos-log-row">
+      <div class="aos-log-tag">[02]</div>
+      <div class="aos-log-name">Blueprint</div>
+      <div class="aos-log-desc">It drafts the full plan — what changes, in what order, and why — as a reviewable document.</div>
+    </div>
+    <div class="aos-log-row">
+      <div class="aos-log-tag">[03]</div>
+      <div class="aos-log-name">Approval gate</div>
+      <div class="aos-log-desc">You review and approve the blueprint. Nothing proceeds without it.</div>
+    </div>
+    <div class="aos-log-row">
+      <div class="aos-log-tag">[04]</div>
+      <div class="aos-log-name">Generation &amp; validation</div>
+      <div class="aos-log-desc">Approved work is generated, executed, and checked against your rules automatically.</div>
+    </div>
+    <div class="aos-log-row">
+      <div class="aos-log-tag">[05]</div>
+      <div class="aos-log-name">Review</div>
+      <div class="aos-log-desc">A dedicated review pass closes the loop, with a full audit trail for every run.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / WAITLIST -->
+<section class="aos-cta" id="waitlist">
+  <div>
+    <div class="aos-section-eyebrow">Early access</div>
+    <h2 class="aos-cta-title">Build with <span class="hl">Anton OS.</span></h2>
+  </div>
+  <div>
+    <form class="aos-cta-form" id="waitlist-form">
+      <input type="email" placeholder="your@email.com" required />
+      <button type="submit">get access</button>
+    </form>
+    <p class="aos-cta-note">No spam. One email when your spot opens.</p>
+  </div>
+</section>
+
+<footer class="aos-footer">
+  <span>© 2026 Anton OS — a product of Anton IO</span>
+  <div class="aos-footer-links">
+    <a href="../index.html">Anton IO</a>
+    <a href="../products.html">All products</a>
+    <a href="https://x.com/AntonIO00ai" target="_blank" rel="noopener">Twitter / X</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
